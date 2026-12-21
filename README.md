@@ -31,8 +31,6 @@ Making an LLM call is the easy part. The real goal is to prove, with tests and s
 
 ---
 
-
-
 ## Architecture
 
 The diagrams show the core request path. Rows marked *Added* in the tables are extra pieces needed to build and test it: a client machine, private DNS and identity. They go into the next version of the diagrams.
