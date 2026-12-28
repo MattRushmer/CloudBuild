@@ -5,8 +5,6 @@ Diagrams:
 <img width="2720" height="1520" alt="aws_private_bedrock_architecture" src="https://github.com/user-attachments/assets/a746346a-1382-4aba-a4da-dfdd931391ad" />
 
 
-
-
 # CloudBuild: Private Access to Azure OpenAI and Amazon Bedrock
 
 > **Status:** Planning. Architecture diagrams are done; the build hasn't started.
